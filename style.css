@@ -1,0 +1,55 @@
+.loginpage{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.loginbox{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap:20px;
+    flex-wrap: wrap;
+
+}
+.loginbox input{
+    padding: 10px;
+    width: 200px;
+        border-radius: 16px;
+        background-color: pink;
+}
+.loginbox button{
+    padding: 10px;
+    width: 100px;
+    background-color:aqua; 
+    border-radius: 16px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+
+
+}
+.loginpage{
+    border: 2px solid black;
+    width: 400px;
+    height: 600px;
+    background-color: rgb(136, 213, 238);
+    display: block;
+    margin-right: auto;
+    margin-left: auto;
+    border-radius: 16px;
+    margin-top:20px;
+   
+}
+.loginbox img{
+    size: cover;
+}
+.loginbox button#signup{
+    background-color: red;
+}
+.loginbox  button#signup:hover{
+    background-color: white;
+    cursor: pointer;
+}
+.loginbox  button:hover{
+    background-color: rgb(115, 204, 97);
+    cursor: pointer;
+}
